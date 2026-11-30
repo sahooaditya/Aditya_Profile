@@ -4,7 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./App.css";
 import Loader from "./components/common/Loader/Loader";
 import MouseFollower from "./components/common/MouseFollower/MouseFollower";
-import ScrollProgress from "./components/common/ScrollProgress/ScrollProgress";
+import SectionNavigation from "./components/common/SectionNavigation/SectionNavigation";
 import Navbar from "./components/layout/Navbar/Navbar";
 import Hero from "./components/sections/Hero/Hero";
 import About from "./components/sections/About/About";
@@ -33,7 +33,8 @@ const App = () => {
   }, []);
 
   useEffect(() => {
-    if (isLoading) return undefined;
+    if (isLoading || window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+      return undefined;
 
     const ctx = gsap.context(() => {
       const animationDirections = {
@@ -108,13 +109,16 @@ const App = () => {
 
   return (
     <div className="app-shell">
-      <ScrollProgress />
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
+      <SectionNavigation />
       <MouseFollower />
       <div className="background-media" aria-hidden="true" />
       <div className="grid-layer" aria-hidden="true" />
       <div className="line-art" aria-hidden="true" />
       <Navbar theme={theme} onThemeToggle={toggleTheme} />
-      <main className="site-main">
+      <main className="site-main" id="main-content" tabIndex={-1}>
         <Hero />
         <About />
         <Skills />

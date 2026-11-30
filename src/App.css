@@ -48,7 +48,7 @@
 
 .background-media {
   z-index: 0;
-  opacity: 0.38;
+  opacity: 0.16;
   background:
     linear-gradient(90deg, var(--bg) 0%, rgba(7, 17, 29, 0.64) 42%, var(--bg) 100%),
     url("./assets/images/hero.jpg") center/cover;
@@ -62,7 +62,7 @@
 
 .grid-layer {
   z-index: 1;
-  opacity: 0.34;
+  opacity: 0.12;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.11) 1px, transparent 1px);
@@ -79,7 +79,7 @@
 
 .line-art {
   z-index: 2;
-  opacity: 0.55;
+  opacity: 0.2;
   background:
     linear-gradient(120deg, transparent 15%, rgba(0, 214, 201, 0.32) 15.2%, transparent 15.7%),
     linear-gradient(28deg, transparent 62%, rgba(255, 186, 73, 0.24) 62.2%, transparent 62.7%),
@@ -87,7 +87,6 @@
     radial-gradient(circle at 82% 36%, rgba(255, 186, 73, 0.18), transparent 24%);
 }
 
-.navbar-shell,
 .site-main,
 .site-footer {
   position: relative;
@@ -97,7 +96,7 @@
 .site-main {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 clamp(1rem, 3vw, 2.5rem);
+  padding: 74px clamp(3rem, 5vw, 4rem) 0 clamp(1rem, 3vw, 2.5rem);
 }
 
 .section-frame {
@@ -107,6 +106,22 @@
 
 .motion-section {
   opacity: 1;
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag-cloud span {
+  padding: 0.45rem 0.58rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  color: var(--muted);
+  background: var(--surface-strong);
+  font-size: 0.78rem;
+  font-weight: 800;
 }
 
 [data-animate] {

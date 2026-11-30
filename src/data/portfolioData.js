@@ -1,3 +1,15 @@
+import linkedinIcon from "../assets/images/linkdin.png";
+import gallerydebugging from "../assets/images/testing.png";
+import gallerygit from "../assets/images/gallery/git.jpg";
+import galleryreact from "../assets/images/gallery/react.jpg";
+import gallerynext from "../assets/images/gallery/next.jpg";
+import galleryjavascript from "../assets/images/gallery/javascript.jpg";
+import galleryui from "../assets/images/gallery/ui.jpg";
+import gallerystate from "../assets/images/gallery/state.jpg";
+import galleryapi from "../assets/images/gallery/api.jpg";
+import galleryperformance from "../assets/images/stock-market.png";
+import galleryai from "../assets/images/translator.png";
+import gallerynetwork from "../assets/images/management.png";
 import heroImage from "../assets/images/aditya.jpg";
 import emailIcon from "../assets/images/email.png";
 import githubIcon from "../assets/images/git.png";
@@ -8,30 +20,24 @@ import performanceIcon from "../assets/images/stock-market.png";
 import toolsIcon from "../assets/images/soft.png";
 import managementIcon from "../assets/images/management.png";
 import testingIcon from "../assets/images/testing.png";
-import htmlIcon from "../assets/images/html.png";
-import cssIcon from "../assets/images/css.png";
-import jsIcon from "../assets/images/js.png";
-import gitAltIcon from "../assets/images/git1.png";
-import facebookIcon from "../assets/images/facebook.png";
-import instagramIcon from "../assets/images/insta.png";
-import linkedinIcon from "../assets/images/linkdin.png";
 import resumePDF from "../assets/images/Aditya Kumar Sahu.pdf";
 
 export const profile = {
   name: "Aditya Kumar Sahu",
-  role: "React.js Developer expanding into Full Stack",
+  role: "Frontend Developer | React.js & Next.js",
   heroImage,
   resumePDF,
   email: "sahooaditya370@gmail.com",
   github: "https://github.com/sahooaditya",
-  location: "India / Remote",
+  linkedin: "https://www.linkedin.com/in/aditya-kumar-sahu90/",
+  location: "Bengaluru, India / Remote",
   summary:
     "Frontend-focused developer with 4+ years of experience building responsive React and Next.js products, now expanding deeper into full-stack development with Node.js, Firebase, APIs, databases, and deployment workflows.",
   highlights: [
     "4+ years experience",
     "React + Next.js",
-    "Full-stack expanding",
-    "Firebase + APIs",
+    "TypeScript",
+    "APIs & authentication",
     "Available for roles",
   ],
 };
@@ -52,8 +58,13 @@ export const skills = [
     title: "Frontend Engineering",
     icon: reactIcon,
     description:
-      "React.js, Next.js, hooks, routing, reusable components, and scalable UI architecture.",
-    stack: ["React", "Next.js", "JavaScript", "TypeScript", "Redux"],
+      "Frontend Development using React.js, Next.js, JavaScript, TypeScript, Redux, Redux Toolkit, REST APIs, Tailwind CSS, Material UI, Ant Design, SCSS, Micro Frontend Architecture, reusable components, responsive UI, state management, performance optimization, authentication, and scalable web application development.",
+    stack: [
+      "React.js", "Next.js", "JavaScript", "TypeScript", "Redux", "Redux Toolkit",
+      "REST APIs", "Tailwind CSS", "Material UI", "Ant Design", "SCSS",
+      "Micro Frontend Architecture", "Reusable Components", "Responsive UI",
+      "State Management", "Performance Optimization", "Authentication", "Scalable Web Applications",
+    ],
     level: 92,
   },
   {
@@ -133,13 +144,13 @@ export const experiences = [
   {
     role: "React.js Software Developer",
     company: "QSImpACT",
-    period: "April 2024 - Present",
+    period: "April 2024 - April 2026",
     location: "United Kingdom / Remote",
     points: [
-      "Built scalable frontend applications with React.js and Next.js for enterprise workflows.",
-      "Created reusable UI components with consistent loading, error, and responsive states.",
-      "Worked with API-driven modules and full-stack handoff points to connect frontend screens with backend services.",
-      "Improved page speed through image optimization, code splitting, and clean rendering patterns.",
+      "Integrated 10+ REST APIs for content delivery and user management, reducing manual data processing time by 40%.",
+      "Built role-based interfaces that improved task efficiency by 30% and reduced page load time by 35%.",
+      "Created interactive Highcharts dashboards to make complex datasets easier to understand.",
+      "Delivered responsive, cross-browser interfaces that reduced bounce rate by 20%.",
     ],
   },
   {
@@ -151,7 +162,7 @@ export const experiences = [
       "Integrated REST APIs with Axios and Fetch for data-heavy product screens.",
       "Managed complex state with Redux, Context API, and route-driven interfaces.",
       "Handled form flows, request payloads, response mapping, and practical API debugging with backend teams.",
-      "Worked on Google Maps API delivery tracking with live route and rider visibility.",
+      "Implemented WebSocket updates, Razorpay payment interfaces, and Firebase OTP login with JWT sessions.",
     ],
   },
   {
@@ -169,158 +180,166 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "Delivery Tracking Dashboard",
-    type: "Maps + Logistics",
-    description:
-      "A responsive tracking interface with Google Maps API, live delivery states, route visibility, and clean operational UI.",
-    tags: ["React", "Google Maps", "API", "Responsive"],
+    title: "QS ImpACT",
+    type: "Impact Submission Platform",
+    description: "Helping users submit their impact stories and helping administrators manage them through clear, role-based workflows.",
+    tags: ["Next.js","TypeScript","Ant Design","Redux","REST APIs"],
+    image: galleryui,
+    contributions: ["Responsive submission forms and Admin/User dashboards.","Draft recovery for in-progress forms after a refresh or return visit.","API-driven content, user management, and interactive impact dashboards."],
   },
   {
-    title: "Enterprise Web Modules",
-    type: "SaaS Frontend",
-    description:
-      "Reusable Next.js screens built for performance, clean data states, and consistent component-driven delivery.",
-    tags: ["Next.js", "SSR", "Components", "SEO"],
-  },
-  {
-    title: "Firebase Portfolio Contact",
-    type: "Full Stack Lead Capture",
-    description:
-      "A polished contact flow that validates input, shows loading states, and stores messages in Firebase Firestore like a lightweight full-stack feature.",
-    tags: ["Firebase", "Firestore", "Forms", "Full Stack"],
-  },
-  {
-    title: "Full Stack Learning Lab",
-    type: "Backend Expansion",
-    description:
-      "Practice modules focused on Node.js APIs, authentication thinking, database schemas, and deployable React-to-backend flows.",
-    tags: ["Node.js", "Express", "MongoDB", "JWT"],
+    title: "SVS Gold",
+    type: "Gold Buying & Pledged Gold Services",
+    description: "Making gold-selling and pledged-gold services easier to explore, with clear service pages and straightforward enquiry paths.",
+    tags: ["React.js","Tailwind CSS","Google Apps Script","REST APIs"],
+    image: galleryapi,
+    contributions: ["Responsive layouts and clear service navigation for customers.","Admin features for rate updates and data exports.","API integrations for real-time information and platform operations."],
   },
 ];
 
 export const freelanceProjects = [
   {
-    title: "Business Website Revamp",
-    category: "Freelance Landing Page",
-    description:
-      "A modern responsive website for service businesses with hero section, service blocks, testimonials, contact CTA, and fast mobile performance.",
-    outcome: "Better first impression, stronger trust, and clear lead conversion path.",
-    stack: ["React", "Responsive UI", "SEO", "Contact Form"],
+    "title": "Business Websites",
+    "category": "A clear first impression",
+    "description": "A responsive website that explains your business, makes services easy to find, and gives visitors a straightforward way to get in touch.",
+    "outcome": "Landing pages, service sections, mobile layouts, and enquiry forms.",
+    "stack": [
+      "React",
+      "Responsive UI",
+      "SEO"
+    ]
   },
   {
-    title: "Portfolio Redesign Package",
-    category: "Personal Branding",
-    description:
-      "A premium portfolio redesign with animated hero, theme switcher, project highlights, resume download, smooth scrolling, and Firebase enquiry capture.",
-    outcome: "Professional online identity for job search, freelancing, and client outreach.",
-    stack: ["React", "GSAP", "Firebase", "Glass UI"],
+    "title": "Product & Dashboard UI",
+    "category": "Complex data, clear interfaces",
+    "description": "Readable dashboards, useful filters, and reliable loading and error states for the people using your product every day.",
+    "outcome": "Reusable screens, charts, tables, and API-connected workflows.",
+    "stack": [
+      "React",
+      "Next.js",
+      "Highcharts",
+      "REST APIs"
+    ]
   },
   {
-    title: "Admin Dashboard UI",
-    category: "SaaS Interface",
-    description:
-      "A clean dashboard experience with stats cards, filterable tables, loading states, API-ready components, and reusable layout structure.",
-    outcome: "Faster operations and scalable UI foundation for product teams.",
-    stack: ["React", "Charts", "API", "Reusable Components"],
-  },
-  {
-    title: "Booking & Lead System",
-    category: "Full Stack Feature",
-    description:
-      "A lightweight booking/contact system with validated forms, Firestore storage, success feedback, and deployable frontend workflow.",
-    outcome: "Simple client enquiry management without heavy backend setup.",
-    stack: ["Firebase", "Firestore", "Forms", "Validation"],
-  },
-  {
-    title: "Startup MVP Frontend",
-    category: "Product Build",
-    description:
-      "A launch-ready MVP interface with landing page, auth-ready screens, dashboard modules, pricing section, and API integration structure.",
-    outcome: "A polished first product version ready for demos and investor conversations.",
-    stack: ["Next.js", "React", "REST API", "MVP"],
-  },
-  {
-    title: "Full Stack CRUD Module",
-    category: "Backend Expansion",
-    description:
-      "A practical CRUD module plan using React frontend, Node.js APIs, database schema thinking, authentication flow, and deployment checklist.",
-    outcome: "Clear path from UI-only work to complete full-stack project delivery.",
-    stack: ["Node.js", "Express", "MongoDB", "JWT"],
-  },
+    "title": "Frontend Improvements",
+    "category": "Make your existing product better",
+    "description": "Help with slow pages, inconsistent components, difficult forms, and layouts that need more care on mobile.",
+    "outcome": "Performance tuning, UI fixes, component refactoring, and authentication flows.",
+    "stack": [
+      "TypeScript",
+      "Performance",
+      "State Management"
+    ]
+  }
 ];
 
-export const galleryFilters = ["All", "Profile", "Technology", "Branding"];
+export const galleryFilters = ["All","Professional Profile","Core Technologies","Development Expertise","Projects","Professional Branding"];
 
 export const galleryImages = [
+  { title: "Professional Overview", category: "Professional Profile", label: "PROFILE", image: heroImage, imageFit: "cover", description: "4+ years of experience delivering production-ready frontend applications." },
+  { title: "React.js Engineering", category: "Core Technologies", label: "TECHNOLOGY", image: galleryreact, imageFit: "contain", description: "Building reusable components, custom hooks, and scalable application architecture." },
+  { title: "Next.js Development", category: "Core Technologies", label: "TECHNOLOGY", image: gallerynext, imageFit: "contain", description: "Developing SEO-friendly applications with SSR, SSG, and optimized rendering." },
+  { title: "JavaScript & TypeScript", category: "Core Technologies", label: "TECHNOLOGY", image: galleryjavascript, imageFit: "contain", description: "Implementing maintainable, type-safe, and efficient application logic." },
+  { title: "UI Engineering", category: "Development Expertise", label: "TECHNOLOGY", image: galleryui, imageFit: "contain", description: "Translating Figma designs into pixel-perfect, responsive interfaces." },
+  { title: "State Management", category: "Development Expertise", label: "TECHNOLOGY", image: gallerystate, imageFit: "contain", description: "Managing complex application states using Redux Toolkit and Context API." },
+  { title: "API Architecture", category: "Development Expertise", label: "TECHNOLOGY", image: galleryapi, imageFit: "contain", description: "Integrating REST APIs, authentication, and real-time application workflows." },
+  { title: "Performance Engineering", category: "Development Expertise", label: "TECHNOLOGY", image: galleryperformance, imageFit: "contain", description: "Improving Core Web Vitals, loading performance, lazy loading, and code splitting." },
+  { title: "AI Integration", category: "Development Expertise", label: "TECHNOLOGY", image: galleryai, imageFit: "contain", description: "Integrating AI/ML and LLM APIs with OpenAI, Azure OpenAI, and Claude." },
+  { title: "Professional Network", category: "Professional Branding", label: "BRANDING", image: gallerynetwork, imageFit: "contain", description: "Professional presence, networking, and career development." },
+  { title: "Git Workflow", category: "Development Expertise", label: "TECHNOLOGY", image: gallerygit, imageFit: "contain", description: "Version control, branching, and collaborative development workflows using Git." },
   {
-    title: "Portfolio Portrait",
-    category: "Profile",
-    image: heroImage,
-    description: "Primary portfolio image used in the hero preview and personal branding section.",
+    title: "Data Visualization with Highcharts",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryperformance,
+    imageFit: "contain",
+    description: "Building interactive dashboards that turn complex datasets into clear, user-friendly visualizations.",
   },
   {
-    title: "React Development",
-    category: "Technology",
-    image: reactIcon,
-    description: "Frontend engineering focus around React, Next.js, reusable UI, and component architecture.",
+    title: "Real-Time Applications",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryapi,
+    imageFit: "contain",
+    description: "Implementing WebSocket updates for live data accuracy and faster user interactions.",
   },
   {
-    title: "UI UX Design",
-    category: "Technology",
-    image: uiIcon,
-    description: "Visual design, responsive layout, glass components, and interaction polish.",
+    title: "Secure Authentication",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryapi,
+    imageFit: "contain",
+    description: "Configuring Firebase OTP login, JWT token handling, and secure user sessions.",
   },
   {
-    title: "API Integration",
-    category: "Technology",
-    image: apiIcon,
-    description: "REST APIs, Firebase workflows, forms, validation, and backend handoff points.",
+    title: "Payment Integration",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryui,
+    imageFit: "contain",
+    description: "Building secure Razorpay payment UI flows that reduce transaction failures and user drop-offs.",
   },
   {
-    title: "HTML CSS JavaScript",
-    category: "Technology",
-    image: htmlIcon,
-    description: "Core web foundation for responsive and accessible frontend experiences.",
+    title: "Draft Recovery & Form Workflows",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: gallerystate,
+    imageFit: "contain",
+    description: "Persisting in-progress form data so users can recover drafts after refreshing or revisiting the page.",
   },
   {
-    title: "CSS Styling",
-    category: "Technology",
-    image: cssIcon,
-    description: "Modern styling, animation-ready layout, responsive grids, and visual systems.",
+    title: "Testing & Debugging",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: gallerydebugging,
+    imageFit: "contain",
+    description: "Using React Developer Tools and browser tools to debug interfaces, handle errors, and improve reliability.",
   },
   {
-    title: "JavaScript Logic",
-    category: "Technology",
-    image: jsIcon,
-    description: "Interactive UI logic, data handling, dynamic states, and frontend behavior.",
+    title: "AI-Assisted Development",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryai,
+    imageFit: "contain",
+    description: "Using Claude, ChatGPT, and Cursor AI to support faster coding and debugging.",
   },
   {
-    title: "Git Workflow",
-    category: "Technology",
-    image: gitAltIcon,
-    description: "Version control, collaboration, clean commits, and project workflow habits.",
+    title: "Agile Collaboration & Mentorship",
+    category: "Professional Profile",
+    label: "PROFILE",
+    image: gallerynetwork,
+    imageFit: "contain",
+    description: "Contributing through code reviews, mentorship, sprint planning, technical documentation, and cross-functional collaboration.",
   },
   {
-    title: "Social Branding",
-    category: "Branding",
-    image: linkedinIcon,
-    description: "Professional profile, client outreach, and portfolio visibility.",
+    title: "E-commerce Interfaces",
+    category: "Development Expertise",
+    label: "TECHNOLOGY",
+    image: galleryui,
+    imageFit: "contain",
+    description: "Building responsive React and Redux shopping interfaces with seamless application state and API-driven data flows.",
   },
   {
-    title: "Creative Presence",
-    category: "Branding",
-    image: instagramIcon,
-    description: "Visual identity and creative presentation for personal branding.",
+    title: "QS ImpACT | Impact Submission Platform",
+    category: "Projects",
+    label: "PROJECT",
+    image: galleryui,
+    imageFit: "contain",
+    description: "Built Next.js and TypeScript submission workflows, role-based Admin/User dashboards, REST API integrations, and recoverable form drafts using Ant Design, SCSS Modules, and Redux.",
   },
   {
-    title: "Community Reach",
-    category: "Branding",
-    image: facebookIcon,
-    description: "Social visibility and contact channel for freelance opportunities.",
+    title: "SVS Gold | Gold Buying & Pledged Gold Services",
+    category: "Projects",
+    label: "PROJECT",
+    image: galleryapi,
+    imageFit: "contain",
+    description: "Developed responsive service pages, enquiry calls to action, admin rate updates, and data exports using React.js, Tailwind CSS, Google Apps Script, and REST APIs.",
   },
 ];
 
 export const contactCards = [
   { label: "Email", value: profile.email, icon: emailIcon, href: `mailto:${profile.email}` },
-  { label: "GitHub", value: profile.github, icon: githubIcon, href: profile.github },
+  { label: "GitHub", value: "github.com/sahooaditya", icon: githubIcon, href: profile.github },
+  { label: "LinkedIn", value: "Connect with Aditya", icon: linkedinIcon, href: profile.linkedin },
 ];

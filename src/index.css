@@ -29,12 +29,9 @@ img {
   background: #00d6c9;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  body,
-  a,
-  button,
-  input,
-  textarea {
-    cursor: none;
-  }
-}
+a, button, input, textarea { -webkit-tap-highlight-color: transparent; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.skip-link { position: fixed; left: 1rem; top: -100px; z-index: 100; padding: .75rem 1rem; color: var(--text); background: var(--glass-solid); border: 1px solid var(--accent); border-radius: 8px; }
+.skip-link:focus { top: 1rem; }
