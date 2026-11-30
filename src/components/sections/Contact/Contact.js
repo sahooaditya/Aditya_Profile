@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import { FiSend } from "react-icons/fi";
+import { FiMapPin, FiSend } from "react-icons/fi";
 import SectionHeading from "../../common/SectionHeading/SectionHeading";
-import { contactCards } from "../../../data/portfolioData";
+import { contactCards, profile } from "../../../data/portfolioData";
 import { db } from "../../../firebase";
 import "./Contact.css";
 
@@ -64,13 +64,15 @@ const Contact = () => {
     <section className="contact-section motion-section section-frame" id="contact">
       <SectionHeading
         eyebrow="Contact"
-        title="Have a role, project, or frontend problem? Let us talk."
-        text="The form keeps the same Firebase workflow, now with a cleaner interface and better feedback states."
+        title="Let's build something people enjoy using."
+        text="Tell me what you are working on, where you need help, or what your team is looking for."
       />
       <div className="contact-grid">
         <div className="contact-panel" data-animate="left">
-          <h3>Quick links</h3>
-          <p>Available for frontend roles, React dashboards, portfolio work, and production UI improvements.</p>
+          <span className="contact-kicker">Start a conversation</span>
+          <h3>A good project starts with a hello.</h3>
+          <p>Looking for a frontend developer, a dashboard refresh, or help turning a design into a working product? Share a little context and we can take it from there.</p>
+          <div className="contact-location"><FiMapPin aria-hidden="true" />{profile.location}</div>
           {contactCards.map((card) => (
             <a className="contact-card" key={card.label} href={card.href} target={card.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
               <img src={card.icon} alt="" />
@@ -82,34 +84,35 @@ const Contact = () => {
           ))}
         </div>
 
-        <form className="contact-form" onSubmit={handleSubmit} data-animate="right">
+        <form className="contact-form" onSubmit={handleSubmit} noValidate data-animate="right">
           <div className="form-row">
             <label>
-              <span>First Name</span>
-              <input name="firstName" value={form.firstName} onChange={updateField} placeholder="Aditya" />
-              {errors.firstName ? <small>{errors.firstName}</small> : null}
+              <span id="firstName-label">First Name</span>
+              <input name="firstName" aria-labelledby="firstName-label" type="text" autoComplete="given-name" required aria-invalid={Boolean(errors.firstName)} aria-describedby={errors.firstName ? "firstName-error" : undefined} value={form.firstName} onChange={updateField} placeholder="Your first name" />
+              {errors.firstName ? <small id="firstName-error" role="alert">{errors.firstName}</small> : null}
             </label>
             <label>
-              <span>Last Name</span>
-              <input name="lastName" value={form.lastName} onChange={updateField} placeholder="Sahu" />
-              {errors.lastName ? <small>{errors.lastName}</small> : null}
+              <span id="lastName-label">Last Name</span>
+              <input name="lastName" aria-labelledby="lastName-label" type="text" autoComplete="family-name" required aria-invalid={Boolean(errors.lastName)} aria-describedby={errors.lastName ? "lastName-error" : undefined} value={form.lastName} onChange={updateField} placeholder="Your last name" />
+              {errors.lastName ? <small id="lastName-error" role="alert">{errors.lastName}</small> : null}
             </label>
           </div>
           <label>
-            <span>Email</span>
-            <input name="email" value={form.email} onChange={updateField} placeholder="you@example.com" />
-            {errors.email ? <small>{errors.email}</small> : null}
+            <span id="email-label">Email</span>
+            <input name="email" aria-labelledby="email-label" type="email" autoComplete="email" required aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "email-error" : undefined} value={form.email} onChange={updateField} placeholder="you@example.com" />
+            {errors.email ? <small id="email-error" role="alert">{errors.email}</small> : null}
           </label>
           <label>
-            <span>Message</span>
-            <textarea name="message" value={form.message} onChange={updateField} placeholder="Tell me about the opportunity..." rows="5" />
-            {errors.message ? <small>{errors.message}</small> : null}
+            <span id="message-label">Message</span>
+            <textarea name="message" aria-labelledby="message-label" required aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "message-error" : undefined} value={form.message} onChange={updateField} placeholder="Tell me about the opportunity..." rows="5" />
+            {errors.message ? <small id="message-error" role="alert">{errors.message}</small> : null}
           </label>
-          <button type="submit" disabled={isSubmitting}>
+          <button type="submit" disabled={isSubmitting} aria-busy={isSubmitting}>
             {isSubmitting ? <i className="button-loader" /> : <FiSend />}
             {isSubmitting ? "Sending..." : "Send Message"}
           </button>
-          {status.message ? <p className={`form-status ${status.type}`}>{status.message}</p> : null}
+          <p className="contact-note">Prefer email? Write to <a href={`mailto:${profile.email}`}>{profile.email}</a>.</p>
+          {status.message ? <p role={status.type === "error" ? "alert" : "status"} className={`form-status ${status.type}`}>{status.message}</p> : null}
         </form>
       </div>
     </section>

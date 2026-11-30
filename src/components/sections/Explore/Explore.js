@@ -5,6 +5,7 @@ import { exploreTech } from "../../../data/portfolioData";
 import "./Explore.css";
 
 const icons = [<FiMonitor />, <FiServer />, <FiDatabase />, <FiGitBranch />];
+const areas = ["Interface & experience", "Services & integration", "Data & infrastructure", "Build & delivery"];
 
 const Explore = () => {
   const directions = ["left", "top", "bottom", "right"];
@@ -13,20 +14,24 @@ const Explore = () => {
     <section className="explore-section motion-section section-frame" id="explore">
       <SectionHeading
         eyebrow="Explore"
-        title="Technology I use now and the full-stack path I am building."
-        text="This section highlights the practical technology areas behind the portfolio: frontend craft, backend growth, database workflows, and shipping habits."
+        title="Strong frontend foundations. Room to keep growing."
+        text="React and Next.js are my everyday tools. Backend services and cloud workflows are where I am building my next set of skills."
       />
       <div className="explore-grid">
         {exploreTech.map((group, index) => (
           <article className="explore-card" key={group.title} data-animate={directions[index % directions.length]} data-delay={index * 0.07}>
-            <div className="explore-icon">{icons[index]}</div>
+            <div className="explore-card-header">
+              <div className="explore-icon" aria-hidden="true">{icons[index]}</div>
+              <span className="explore-area">{areas[index]}</span>
+              <span className="explore-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+            </div>
             <h3>{group.title}</h3>
             <p>{group.text}</p>
-            <div className="explore-list">
+            <ul className="explore-list" aria-label={`${group.title} technologies`}>
               {group.items.map((item) => (
-                <span key={item}>{item}</span>
+                <li key={item}><span className="explore-tech-dot" aria-hidden="true" />{item}</li>
               ))}
-            </div>
+            </ul>
           </article>
         ))}
       </div>

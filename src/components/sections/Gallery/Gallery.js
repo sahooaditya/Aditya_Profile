@@ -40,8 +40,8 @@ const Gallery = () => {
     <section className="gallery-section motion-section section-frame" id="gallery">
       <SectionHeading
         eyebrow="Gallery"
-        title="Visual gallery with clickable filters and image preview."
-        text="Browse profile, technology, and branding images. Click any image to preview it in full screen."
+        title="A closer look at what I work with."
+        text="Browse the technologies, skills, and projects behind my work. Images illustrate each area; select a card to explore it."
       />
 
       <div className="gallery-filters" data-animate="bottom">
@@ -50,6 +50,7 @@ const Gallery = () => {
             className={activeFilter === filter ? "active" : ""}
             type="button"
             key={filter}
+            aria-pressed={activeFilter === filter}
             onClick={() => setActiveFilter(filter)}
           >
             {filter}
@@ -68,13 +69,13 @@ const Gallery = () => {
             data-delay={(index % 4) * 0.05}
           >
             <span className="gallery-image-wrap">
-              <img src={item.image} alt={item.title} />
+              <img src={item.image} alt={item.title} loading="lazy" width="640" height="380" style={{ objectFit: item.imageFit }} />
               <span className="gallery-preview-icon">
                 <FiMaximize2 />
               </span>
             </span>
             <span className="gallery-info">
-              <small>{item.category}</small>
+              <small>{item.label}</small>
               <strong>{item.title}</strong>
               <em>{item.description}</em>
             </span>
@@ -91,7 +92,7 @@ const Gallery = () => {
             </button>
             <img src={previewImage.image} alt={previewImage.title} />
             <div className="gallery-preview-caption">
-              <small>{previewImage.category}</small>
+              <small>{previewImage.label}</small>
               <h3>{previewImage.title}</h3>
               <p>{previewImage.description}</p>
             </div>

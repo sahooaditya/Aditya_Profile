@@ -29,12 +29,14 @@ const Hero = () => {
       <section className="hero-section section-frame" id="home">
         <div className="hero-copy">
           <span className="eyebrow" data-animate="top">
-            React + Next.js Portfolio
+            Aditya Kumar Sahu / Frontend Developer
           </span>
           <h1 data-animate="left">
-            Building polished web interfaces that feel fast, clear, and alive.
+            Engineering modern web experiences with precision, performance, and purpose.
           </h1>
-          <p data-animate="right">{profile.summary}</p>
+          <p data-animate="right">
+            Frontend Developer with 4+ years of experience building responsive, scalable applications with React.js, Next.js, and TypeScript.
+          </p>
           <div className="hero-actions" data-animate="bottom">
             <a className="primary-link" href="#contact">
               <FiMail />
@@ -49,6 +51,11 @@ const Hero = () => {
             {profile.highlights.map((item) => (
               <span key={item}>{item}</span>
             ))}
+          </div>
+          <div className="hero-proof" data-animate="bottom">
+            <div><strong>10+</strong><span>REST APIs integrated</span></div>
+            <div><strong>35%</strong><span>Lower page load time</span></div>
+            <div><strong>4+ years</strong><span>Frontend experience</span></div>
           </div>
         </div>
 
